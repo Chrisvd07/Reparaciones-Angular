@@ -1,0 +1,105 @@
+/* Reset */
+html,
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Contenedor general */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #e3e3e3
+}
+
+/* CONTENEDOR SUPERIOR */
+.login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 900px;
+    height: 500px;
+}
+
+.login-background {
+    background: rgba(70, 120, 200, 0.6);
+    backdrop-filter: blur(2px);
+    height: 70%;
+    width: 100%;
+    border-radius: 15px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 40px;
+    color: #fff;
+    align-items: center;
+    transition: transform .6s ease;
+}
+
+.vista-registro,
+.vista-inicio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+}
+
+.login-background button {
+    border: 1px solid #fff;
+    background: transparent;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+/* FORMULARIO */
+.login-container {
+    background: white;
+    width: 50%;
+    height: 100%;
+    border-radius: 15px;
+
+    position: absolute;
+    top: 0;
+    left: 5%;
+
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    transition: transform .6s ease;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.login-form input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.login-form button {
+    padding: 12px;
+    background: #4A80FF;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
